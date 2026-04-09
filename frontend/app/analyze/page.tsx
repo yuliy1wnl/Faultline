@@ -15,7 +15,7 @@ export default function Analyze() {
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
 
-  const API = "http://localhost:8000";
+  const API = "https://faultline-backend.onrender.com";
 
   async function handleIndex() {
     if (!githubUrl) return;
